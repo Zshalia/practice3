@@ -1,0 +1,81 @@
+/* Reset & Base Style */
+body {
+margin: 0;
+padding: 0;
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f0f2f5;
+}
+
+/* App Wrapper */
+.app {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+}
+
+/* Header */
+.app header {
+background-color: #4a90e2;
+color: white;
+padding: 20px;
+text-align: center;
+}
+
+/* Navigation */
+.app nav {
+margin-top: 10px;
+}
+
+.app nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-weight: bold;
+transition: color 0.3s ease;
+}
+
+.app nav a:hover {
+color: #ffd700;
+text-decoration: underline;
+}
+
+/* Main Content */
+main {
+flex: 1;
+padding: 40px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+/* Page Card */
+.page {
+background-color: #ffffff;
+padding: 30px 40px;
+border-radius: 12px;
+min-width: 320px;
+max-width: 600px;
+text-align: center;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Page Titles */
+.page h2 {
+margin-bottom: 15px;
+color: #333;
+}
+
+/* Page Text */
+.page p {
+color: #555;
+font-size: 16px;
+line-height: 1.6;
+}
+
+/* Footer */
+footer {
+background-color: #4a90e2;
+color: white;
+text-align: center;
+padding: 15px;
+}
